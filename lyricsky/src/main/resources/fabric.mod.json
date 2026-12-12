@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "lyricsky",
+  "version": "${version}",
+  "name": "LyricSky",
+  "description": "Zeigt die Woerter deines Spotify-Songs live im Bild an, genau im Takt.",
+  "authors": ["du"],
+  "environment": "client",
+  "entrypoints": { "client": ["dev.lyricsky.LyricSkyClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
